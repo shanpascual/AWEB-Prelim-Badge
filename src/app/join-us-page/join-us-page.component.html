@@ -1,0 +1,37 @@
+<header class="hero join-hero">
+  <div class="overlay">
+    <div class="hero-content">
+      <h1>Join Our Mailing List!</h1>
+      <p>Join and meet thousands academicians around the globe and stay updated!</p>
+      <button class="btn-outline">Click here to JOIN!</button>
+    </div>
+  </div>
+</header>
+
+<section class="container mt-5 text-start"> <h1 class="display-6 fw-bold">Fill the form below:</h1>
+  <hr>
+
+  <div class="row mb-3">
+    <div class="col-md-5 d-flex align-items-center">
+      <label class="me-2 fw-bold text-nowrap">Firstname:</label>
+      <input type="text" class="form-control w-75" [(ngModel)]="firstName">
+    </div>
+    <div class="col-md-5 d-flex align-items-center">
+      <label class="me-2 fw-bold text-nowrap">Lastname:</label>
+      <input type="text" class="form-control w-75" [(ngModel)]="lastName">
+    </div>
+  </div>
+
+  <p class="mb-4">Fullname: {{ firstName }} {{ lastName }}</p>
+
+  <div class="mb-3 d-flex align-items-center">
+    <label class="me-2 fw-bold text-nowrap">Enter Email Address:</label>
+    <input type="email" class="form-control w-25" [(ngModel)]="email"> </div>
+  <p class="mb-4">Email: {{ email }}</p>
+
+  <div class="mb-3 d-flex align-items-center">
+    <label class="me-2 fw-bold text-nowrap">Enter Institution/Affiliation:</label>
+    <input type="text" class="form-control w-50" [(ngModel)]="institution">
+  </div>
+  <p>Academic Institution: {{ institution }}</p>
+</section>

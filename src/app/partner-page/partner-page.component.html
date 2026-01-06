@@ -1,0 +1,31 @@
+<header class="hero partner-hero">
+  <div class="overlay">
+    <div class="hero-content">
+      <h1>Our Partners</h1>
+      <button class="btn-outline">Become a Sponsor</button>
+    </div>
+  </div>
+</header>
+
+<section class="partner-section">
+  <h2>Below are our Corporate Partners</h2>
+
+  <table class="partner-table">
+    <thead>
+      <tr>
+        <th>Company</th>
+        <th>Trademark</th>
+        <th>Sponsorship</th>
+        <th>Go to Website</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let partner of partners">
+        <td>{{ partner.company }}</td>
+        <td><img [src]="partner.trademark" [alt]="partner.company" class="table-logo"></td>
+        <td>{{ partner.sponsorship }}</td>
+        <td><a [href]="partner.url" class="view-link">View website</a></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
